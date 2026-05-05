@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dynamic Colors (Dark Mode Overrides) -->
+    <color name="dynamic_background">#0F172A</color>
+    <color name="dynamic_surface">#1E293B</color>
+    <color name="dynamic_text_primary">#F8FAFC</color>
+    <color name="dynamic_text_secondary">#94A3B8</color>
+    <color name="dynamic_glass_bg">#267C4DFF</color>
+    <color name="dynamic_glass_border">#33FFFFFF</color>
+    <color name="dynamic_glass_overlay">#0DFFFFFF</color>
+
+    <!-- Legacy Compatibility (Pointing to Dynamic) -->
+    <color name="background_dark">@color/dynamic_background</color>
+    <color name="surface_dark">@color/dynamic_surface</color>
+    <color name="text_primary">@color/dynamic_text_primary</color>
+    <color name="text_secondary">@color/dynamic_text_secondary</color>
+    <color name="glass_border">@color/dynamic_glass_border</color>
+    <color name="glass_overlay">@color/dynamic_glass_overlay</color>
+    <color name="glass_white">@color/dynamic_glass_bg</color>
+</resources>

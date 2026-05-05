@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Glow/Halo -->
+    <path
+        android:pathData="M54,54m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0"
+        android:fillColor="#1A7C4DFF" />
+
+    <!-- Stylized 'C' for Club -->
+    <path
+        android:pathData="M68,38C64.5,34.5 59.5,32.5 54,32.5C42.1,32.5 32.5,42.1 32.5,54C32.5,65.9 42.1,75.5 54,75.5C59.5,75.5 64.5,73.5 68,70"
+        android:strokeWidth="5"
+        android:strokeColor="@color/primary"
+        android:strokeLineCap="round" />
+
+    <!-- Stylized 'E' for Event -->
+    <path
+        android:pathData="M48,45L62,45M48,54L60,54M48,63L62,63"
+        android:strokeWidth="5"
+        android:strokeColor="@color/secondary"
+        android:strokeLineCap="round" />
+    
+    <!-- Vertical bar for 'E' -->
+    <path
+        android:pathData="M48,45L48,63"
+        android:strokeWidth="5"
+        android:strokeColor="@color/secondary"
+        android:strokeLineCap="round" />
+
+    <!-- Community Dots (Members) -->
+    <path
+        android:pathData="M75,50m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
+        android:fillColor="@color/accent_pink" />
+    <path
+        android:pathData="M72,62m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
+        android:fillColor="@color/accent_gold" />
+    <path
+        android:pathData="M65,75m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
+        android:fillColor="@color/success" />
+
+</vector>

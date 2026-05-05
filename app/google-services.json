@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "942026756971",
+    "project_id": "clubregistration-e0d52",
+    "storage_bucket": "clubregistration-e0d52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942026756971:android:967f4bc11124ab75dab22e",
+        "android_client_info": {
+          "package_name": "com.example.clubregistration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh_mZsEOPWdXK93fuuoP6xKubm7BhgvR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
